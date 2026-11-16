@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 - 2026-11-16
+
+- 整合本機的資料查核、風險人工複核與研究計畫交付檢查，保留 v1.3.0 的新穎性與重疊度流程。
+
 ## 1.3.0 - 2026-09-25
 
 - Added a mandatory novelty/overlap gate before candidate scoring and again before full prework drafting.

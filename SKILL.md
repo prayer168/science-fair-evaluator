@@ -1,6 +1,8 @@
 ---
 name: science-fair-evaluator
 description: Evaluate and evolve elementary-school science fair ideas from any seed, including a topic, observation, link, article, video, image, file, dataset, or rough note. Automatically search comparable Taiwan and international work, run a formal novelty/overlap gate, assess safety, feasibility, and evidence quality, then offer 3–5 selectable research directions. After the user selects a direction that passes the novelty gate, create a complete science-fair prework book without Discussion or Conclusion sections. Use for topic screening, prior-work comparison, novelty-gap analysis, candidate generation, research design, and prework reports.
+metadata:
+  version: 1.3.1
 ---
 
 # Science Fair Evaluator
@@ -25,7 +27,7 @@ Do not skip Phase 1 merely because the input is short. Do not produce the full p
    - Taiwan science-fair records, local competition PDFs, and relevant official guidance;
    - international peer-reviewed research, universities, museums, government agencies, and technical standards.
 3. Search conceptual synonyms and mechanism terms, not only the user's exact title or keyword.
-4. Create a compact evidence ledger that separates verified evidence, user claims, assumptions, safety constraints, search boundaries, and unresolved uncertainties.
+4. Create a compact evidence ledger that separates verified evidence, user claims, assumptions, safety constraints, search boundaries, and unresolved uncertainties. Cite usable sources for material claims and qualify conclusions when evidence or browsing is unavailable.
 5. Never claim that no one has done the topic. Use calibrated wording such as「在本次搜尋範圍內，未找到高度相同的公開研究」.
 
 ### 2. Mandatory novelty/overlap gate
@@ -115,5 +117,7 @@ Formal experiments may begin only when G0–G3 pass or when any conditional item
 ## Safety and Integrity
 
 Do not recommend uncontrolled fire, high voltage, pressure vessels, toxic/corrosive chemicals, pathogens or mold culture, bodily fluids, medicines, ecological release, vertebrate harm, privacy-sensitive human data, or unsupported health claims. Substitute safer materials, sealed systems, simulations, low-voltage kits, or teacher-prepared components where possible.
+
+For projects involving humans, animals, biological growth, chemicals, heat, electricity, outdoor collection, personal data, or public claims, identify the point that requires human review and propose safer substitutions where appropriate. Before delivering a selected project plan, verify that each research purpose maps to an experiment, each experiment identifies its variables and measurements, each safety risk has a mitigation, and each citation has a reference entry.
 
 Never fabricate sources, findings, measurements, precision, product specifications, novelty, or award predictions. Prefer a narrow, measurable, student-owned investigation over a broad or fashionable topic.
