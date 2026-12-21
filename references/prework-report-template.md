@@ -55,7 +55,7 @@ Choose one primary title and explain why. Add one fallback only when the primary
 
 ## S3 Background and motivation
 
-Default length 500–1000 Chinese characters, 350–700 English words or 800–1500 Japanese characters, unless the competition sets another. Integrate daily-life or local context, scientific mechanism, authoritative and academic evidence, prior science fair overlap, the research gap, and feasibility for elementary students. Use author–year citations throughout. Avoid unsourced phrases such as "many studies show".
+Default length 500–1000 Chinese characters, 350–700 English words or 800–1500 Japanese characters, unless the competition sets another. Integrate daily-life or local context, scientific mechanism, authoritative and academic evidence, prior science fair overlap, the research gap, and feasibility for the chosen grade band. Use author–year citations throughout. Avoid unsourced phrases such as "many studies show".
 
 ## S4 Research question, prediction and purposes
 

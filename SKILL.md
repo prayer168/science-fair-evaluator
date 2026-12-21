@@ -1,6 +1,6 @@
 ---
 name: science-fair-evaluator
-description: Turns any rough science fair idea (a topic, observation, link, article, video, photo, file or dataset) into 3–5 safe, measurable, non-duplicate research directions for elementary-school students, then writes a complete pre-experiment research plan for the one the user picks. Searches comparable prior projects in the user's country plus international research, grades overlap and novelty, checks safety and feasibility, and answers in the user's language (Traditional Chinese, English and Japanese templates built in). Use when someone says "is this a good science fair topic", "evaluate my science fair idea", "has this been done before", "help my student pick a science fair project", "科展題目評估", "這個題目會不會撞題", "科展前置作業", "自由研究のテーマを考えて" or "科学研究の計画書".
+description: Turns any rough science fair idea (a topic, observation, link, article, video, photo, file or dataset) into 3–5 safe, measurable, non-duplicate research directions for elementary or middle-school students, then writes a complete pre-experiment research plan for the one the user picks. Searches comparable prior projects in the user's country plus international research, grades overlap and novelty, checks safety and feasibility, and answers in the user's language (Traditional Chinese, English and Japanese templates built in). Use when someone says "is this a good science fair topic", "evaluate my science fair idea", "has this been done before", "help my student pick a science fair project", "科展題目評估", "這個題目會不會撞題", "科展前置作業", "自由研究のテーマを考えて" or "科学研究の計画書".
 metadata:
   version: 2.0.0
 ---
@@ -15,7 +15,7 @@ Treat every input as a research seed, not a finished title. The job has two phas
 2. Use the built-in localized headings and phrases in `references/localization.md` for `zh-Hant`, `en` and `ja`. For any other language, translate the English headings faithfully and keep the same structure.
 3. **Region** decides which competition records to search first and which report conventions to follow. Use, in order: what the user states → the competition they name → the default for their language in `references/localization.md`. If the region is still unclear and it would change the search, ask one short question; otherwise state the assumption in one line and continue.
 4. Keep source titles, quotations and citations in their original language. Add a short translation in brackets only when it helps the reader.
-5. Age focus: elementary (primary) students, roughly ages 8–12. If the user asks for lower-secondary students, keep every gate and raise the difficulty ceiling, and say so.
+5. **Grade band:** elementary (primary, roughly ages 8–12) by default. Switch to lower-secondary (middle school or junior high, roughly ages 12–15) when the user names that level, a grade 7–9 student, or a middle-school division (國中組, 中学校の部, middle school fair). State the band in the evidence ledger and apply the band rules in `references/evaluation-framework.md`. Safety and student-ownership gates never loosen with age.
 
 ## Two-phase workflow
 
@@ -77,6 +77,7 @@ End Phase 1 with clearly separate choices and ask for one selection. Use a nativ
 7. For prototypes or optimization, define baseline, objective metrics, trade-offs, robustness tests and external validation before data collection.
 8. Cite in APA 7 (or the style the user's competition requires). Every in-text citation appears in the reference list, under the localized reference heading.
 9. Run the validation checklist, repair contradictions, and end with Ready / Conditionally ready / Not ready (localized), the main remaining uncertainty and the first pilot-test requirement.
+10. After the plan, offer a one-page student topic card in one line. Write it only when the user accepts or asks for it (for example 「學生版」, "student version", 「児童用」), using `references/student-card-template.md`.
 
 ## Stage gates
 
@@ -90,7 +91,8 @@ Formal experiments start only when G0–G3 pass or each conditional item has a w
 ## Output format
 
 - Phase 1: evidence ledger → seed diagnosis and prior-work table → candidate comparison table → candidate cards → recommendation → selection line.
-- Phase 2: the full plan in template order, ending with the validation verdict line.
+- Phase 2: the full plan in template order, ending with the validation verdict line and a one-line offer of the student topic card.
+- Student card: one printable page in the order of `references/student-card-template.md`.
 - Worked examples of both phases are in `examples/`.
 
 ## Safety and integrity

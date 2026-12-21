@@ -64,7 +64,9 @@ When applicable:
 - [ ] External or real-world validation is planned.
 - [ ] Success and failure criteria are defined before data collection.
 
-## F. Elementary-School Appropriateness
+## F. Grade-Band Appropriateness
+
+- [ ] The grade band is stated and the band rules in `evaluation-framework.md` were applied.
 
 - [ ] Students can explain the core mechanism in age-appropriate language.
 - [ ] Students can perform the central measurements themselves.

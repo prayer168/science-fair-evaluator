@@ -4,7 +4,7 @@
 
 Render dimension names and labels in the output language with `localization.md`.
 
-Treat each input as a possible research seed. A strong elementary-school project should establish this chain:
+Treat each input as a possible research seed. A strong project at the student's grade band should establish this chain:
 
 `real problem → scientific mechanism → independent variable → measurable outcome → fair comparison → repeated evidence → analysis and limits → real-world validation`
 
@@ -72,6 +72,22 @@ The project must be finishable with enough time for pilot testing, formal trials
 
 A failed safety, testability, or student-ownership gate disqualifies a candidate from primary recommendation.
 
+## Grade-Band Rules
+
+Apply the band chosen in `SKILL.md` section 0. Hard gates are the same for both bands; only the ceiling of method and analysis changes.
+
+| Aspect | Elementary (about ages 8–12) | Lower-secondary (about ages 12–15) |
+|---|---|---|
+| Question type | One independent variable, a clear comparison | One or two independent variables; simple interactions allowed with a full design |
+| Measurement | Rulers, scales, timers, thermometers, counts, photos | Plus calibrated sensors, data loggers, simple image analysis |
+| Analysis | Averages, range, bar and line graphs | Plus standard deviation or error bars, scatter plots, simple linear trends |
+| Modelling | A rule or ratio the student can explain | A simple formula fitted to data and tested on new data |
+| Repeats | At least 3, ideally 5 | At least 5, with the reason for the number |
+| Prior-work lane | Elementary divisions of regional fairs first | Middle-school divisions first, then elementary and high-school work for overlap |
+| Age-suitability score | Can a child of that age explain and run the core work? | Same question for a student of that age; raise the bar for mechanism depth |
+
+Never raise the band to make an unsafe or adult-run project acceptable.
+
 ## Prior-Work Search
 
 Search before finalizing the topic. Use a balanced mix of:
@@ -106,7 +122,7 @@ Score these dimensions:
 | Researchability | Can it become a clear, controlled, answerable investigation? |
 | Mechanism depth | Does the project investigate why, not only what? |
 | Novelty | Is there a defensible contribution? |
-| Age suitability | Can students understand and perform the core work? |
+| Age suitability | Can students in the chosen grade band understand and perform the core work? |
 | Student ownership | Are student decisions and revisions visible? |
 | Measurability | Are outcomes measurable with sufficient reliability? |
 | Experimental control | Are comparisons, controls, repeats, and calibration credible? |

@@ -94,7 +94,7 @@ Score-column labels (same order as `evaluation-framework.md`):
 | 可研究性 | Researchability | 研究しやすさ |
 | 機制深度 | Mechanism depth | しくみの深さ |
 | 新穎性 | Novelty | 新しさ |
-| 國小適切性 | Age suitability | 学年への適切さ |
+| 年段適切性 | Age suitability | 学年への適切さ |
 | 學生主體性 | Student ownership | 児童の主体性 |
 | 可量測性 | Measurability | 測定のしやすさ |
 | 實驗控制 | Experimental control | 実験の統制 |
@@ -155,7 +155,29 @@ Sub-headings inside a section: translate from the template naturally. Keep the r
 | 17 | 與既有研究差異／研究缺口 | Difference from prior work / gap | 先行研究との違い／研究の空白 |
 | 18 | 成功判定與下一步 | Success criterion and next step | 成功の基準と次の一歩 |
 
-## 7. Terminology notes
+## 7. Student topic card headings
+
+| ID | `zh-Hant` | `en` | `ja` |
+|---|---|---|---|
+| C1 | 我想知道什麼 | What I want to find out | 調べたいこと |
+| C2 | 我的預測 | My prediction | わたしの予想 |
+| C3 | 我改變／我測量／我保持一樣 | What I change / what I measure / what I keep the same | 変えること／測ること／そろえること |
+| C4 | 我需要的東西 | Things I need | 用意するもの |
+| C5 | 實驗步驟 | Steps | 実験の手順 |
+| C6 | 我的紀錄表 | My record table | 記録表 |
+| C7 | 注意安全 | Stay safe | 安全のために |
+| C8 | 我怎麼知道結果 | How I will know | 結果の見方 |
+| C9 | 什麼時候要問老師 | When to ask my teacher | 先生に聞くとき |
+| Tag | 【大人陪同】 | [With an adult] | 【大人といっしょに】 |
+
+## 8. Grade-band names
+
+| Band | `zh-Hant` | `en` | `ja` |
+|---|---|---|---|
+| Elementary | 國小（中高年級） | Elementary (primary) | 小学校 |
+| Lower-secondary | 國中 | Middle school / lower secondary | 中学校 |
+
+## 9. Terminology notes
 
 - `zh-Hant`: use Taiwan terms (操縱變因、應變變因、控制變因、對照組、作品說明書). Avoid Mainland terms such as 自變量／因變量.
 - `ja`: for elementary readers prefer plain words (変える条件・そろえる条件・測る結果); add 独立変数／従属変数 in brackets only for teacher-facing text.

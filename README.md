@@ -17,7 +17,7 @@
 - **English**: school, district, state or national fair conventions in the user's country; APA 7 "References".
 - **日本語**：地域の科学作品展・自由研究コンクールの慣例、「参考文献」。
 
-其他語言會依英文模板翻譯，結構不變。標題對照、固定句與各地區要先查的科展資料在 `references/localization.md`，三種語言的範例在 `examples/`。
+其他語言會依英文模板翻譯，結構不變。也支援國中年段，並可在作品書完成後產出一頁式學生版題目卡。標題對照、固定句與各地區要先查的科展資料在 `references/localization.md`，三種語言的範例在 `examples/`。
 
 ## 上架 Agensi
 
@@ -378,6 +378,7 @@ science-fair-evaluator/
 │   └── openai.yaml
 ├── references/
 │   ├── localization.md
+│   ├── student-card-template.md
 │   ├── novelty-overlap-gate.md
 │   ├── evaluation-framework.md
 │   ├── candidate-selection-template.md
@@ -389,7 +390,11 @@ science-fair-evaluator/
 │   ├── phase1-walkthrough.en.md
 │   ├── phase1-walkthrough.zh-Hant.md
 │   ├── phase1-walkthrough.ja.md
-│   └── phase2-plan-excerpt.en.md
+│   ├── phase2-plan-excerpt.en.md
+│   ├── phase2-plan-excerpt.zh-Hant.md
+│   ├── phase2-plan-excerpt.ja.md
+│   ├── student-card.zh-Hant.md
+│   └── student-card.en.md
 ├── agensi/
 │   ├── PACKAGE_README.md
 │   ├── LISTING.md

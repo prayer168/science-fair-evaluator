@@ -6,6 +6,9 @@
 - Region-aware prior-work search: the regional lane now follows the user's country or named competition (Taiwan, Japan, English-speaking fairs) instead of always Taiwan, plus the international lane in every run.
 - Templates rewritten as language-neutral section IDs (P1–P5, S0–S18, SV) with English instructions; Taiwan 作品說明書 conventions kept as the `zh-Hant` default.
 - Added `examples/` with worked Phase-1 walkthroughs in three languages and a Phase-2 excerpt; example prior-work rows are placeholders so no citation is invented.
+- Added a middle-school (lower-secondary) grade band with its own method and analysis ceiling; safety and student-ownership gates unchanged.
+- Added a one-page student topic card (`references/student-card-template.md`), offered after every Phase-2 plan.
+- Added Phase-2 examples in Traditional Chinese and Japanese, student-card examples, and a buyer README in three languages.
 - Licensed under CC BY-NC 4.0 (`LICENSE`); the licence file stays out of the Agensi zip, whose copy follows Agensi's buyer terms.
 - Added Agensi packaging: `agensi/` (buyer README, listing draft, listing frontmatter, licence options) and `tools/build-agensi-zip.py`, which builds the upload zip and blocks off-platform links (Agensi Terms 6.3a).
 

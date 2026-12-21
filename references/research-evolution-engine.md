@@ -146,7 +146,7 @@ The evolved topic must pass:
 - clear manipulated variable;
 - measurable dependent variable;
 - realistic controls and repeats;
-- elementary student ownership;
+- student ownership at the chosen grade band;
 - available time and materials;
 - defensible contribution;
 - understandable analysis.
