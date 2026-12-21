@@ -373,6 +373,7 @@ science-fair-evaluator/
 ├── VERSION
 ├── version.md
 ├── CHANGELOG.md
+├── LICENSE
 ├── agents/
 │   └── openai.yaml
 ├── references/
@@ -445,6 +446,8 @@ science-fair-evaluator/
 ---
 
 ## 授權與貢獻
+
+本技能採用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)（姓名標示-非商業性）授權，全文見 `LICENSE`。可在非商業目的下使用與改作，須標示作者；未經作者同意不得販售本技能或改作版本。透過 Agensi 取得的版本另依 Agensi 買家條款，不得轉散布。
 
 此 Repository 可持續擴充新的評估規準、研究模板與範例。提交修改前，請確認：
 
