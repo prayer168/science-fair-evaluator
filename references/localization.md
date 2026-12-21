@@ -84,6 +84,7 @@ Candidate-card field labels:
 | 預估週數 | Estimated weeks | 目安の週数 |
 | 主要設備 | Key equipment | 主な道具 |
 | 最大風險 | Biggest risk | 最大のリスク |
+| 重疊等級與新穎性 | Overlap level and novelty gate | 重なりと新しさ |
 | 備案 | Fallback | 代わりの案 |
 
 Score-column labels (same order as `evaluation-framework.md`):

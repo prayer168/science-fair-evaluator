@@ -153,6 +153,8 @@ Common upgrades:
 
 ## Recommended Evaluation Output
 
+This is the content an evaluation must cover. In Phase 1, present it in the order of `candidate-selection-template.md`; items 11–14 and 16 belong to the Phase-2 plan.
+
 1. Input and evidence summary
 2. Go / conditional go / no-go verdict
 3. Scientific mechanism
