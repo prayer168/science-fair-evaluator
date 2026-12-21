@@ -1,123 +1,100 @@
 ---
 name: science-fair-evaluator
-description: Evaluate and evolve elementary-school science fair ideas from any seed, including a topic, observation, link, article, video, image, file, dataset, or rough note. Automatically search comparable Taiwan and international work, run a formal novelty/overlap gate, assess safety, feasibility, and evidence quality, then offer 3–5 selectable research directions. After the user selects a direction that passes the novelty gate, create a complete science-fair prework book without Discussion or Conclusion sections. Use for topic screening, prior-work comparison, novelty-gap analysis, candidate generation, research design, and prework reports.
+description: Turns any rough science fair idea (a topic, observation, link, article, video, photo, file or dataset) into 3–5 safe, measurable, non-duplicate research directions for elementary-school students, then writes a complete pre-experiment research plan for the one the user picks. Searches comparable prior projects in the user's country plus international research, grades overlap and novelty, checks safety and feasibility, and answers in the user's language (Traditional Chinese, English and Japanese templates built in). Use when someone says "is this a good science fair topic", "evaluate my science fair idea", "has this been done before", "help my student pick a science fair project", "科展題目評估", "這個題目會不會撞題", "科展前置作業", "自由研究のテーマを考えて" or "科学研究の計画書".
 metadata:
-  version: 1.3.1
+  version: 2.0.0
 ---
 
 # Science Fair Evaluator
 
-Use Traditional Chinese unless the user requests another language. Treat every input as a research seed, not as a finished title.
+Treat every input as a research seed, not a finished title. The job has two phases: evaluate and offer choices, then plan the chosen project. Never invent sources, results, measurements or award chances.
 
-## Two-Phase Workflow
+## 0. Language and region (do this first)
 
-Always determine whether the user has selected a candidate.
+1. **Output language** = the language of the user's latest message, unless they ask for another. Keep that language for the whole answer, including tables, headings and the selection prompt.
+2. Use the built-in localized headings and phrases in `references/localization.md` for `zh-Hant`, `en` and `ja`. For any other language, translate the English headings faithfully and keep the same structure.
+3. **Region** decides which competition records to search first and which report conventions to follow. Use, in order: what the user states → the competition they name → the default for their language in `references/localization.md`. If the region is still unclear and it would change the search, ask one short question; otherwise state the assumption in one line and continue.
+4. Keep source titles, quotations and citations in their original language. Add a short translation in brackets only when it helps the reader.
+5. Age focus: elementary (primary) students, roughly ages 8–12. If the user asks for lower-secondary students, keep every gate and raise the difficulty ceiling, and say so.
 
-- **Phase 1 — automatic evaluation and selection:** use when the user supplies any new seed, link, topic, article, file, image, video, or note without a selected candidate.
-- **Phase 2 — complete prework book:** use only after the user explicitly selects a Phase-1 candidate by its label, exact title, or an unambiguous statement such as「選 B」or「以候選 3 進行前置作業」. If the user supplies an already-finalized title and explicitly requests the prework book, treat that title as selected **only after the novelty/overlap gate is run**.
+## Two-phase workflow
 
-Do not skip Phase 1 merely because the input is short. Do not produce the full prework book while the user is still comparing candidates. Do not enter Phase 2 when the selected direction is classified as redesign-required or near-duplicate.
+- **Phase 1 — evaluate and offer candidates:** for any new seed without a selected candidate.
+- **Phase 2 — complete research plan:** only after the user explicitly selects a Phase-1 candidate by label, exact title, or an unambiguous statement (for example "go with B", 「選 B」, 「Bでお願いします」). If the user supplies an already-final title and asks for the plan, run the novelty/overlap gate on it first.
 
-## Phase 1 — Automatic Evaluation and Candidate Selection
+Do not skip Phase 1 because the input is short. Do not write the full plan while the user is still comparing. Do not enter Phase 2 for a direction rated redesign-required or near-duplicate.
+
+## Phase 1 — Evaluate and offer candidates
 
 ### 1. Intake and evidence
 
-1. Read or inspect every available user-provided artifact with the suitable tool.
-2. Browse current, authoritative sources before making factual claims. Search both:
-   - Taiwan science-fair records, local competition PDFs, and relevant official guidance;
-   - international peer-reviewed research, universities, museums, government agencies, and technical standards.
-3. Search conceptual synonyms and mechanism terms, not only the user's exact title or keyword.
-4. Create a compact evidence ledger that separates verified evidence, user claims, assumptions, safety constraints, search boundaries, and unresolved uncertainties. Cite usable sources for material claims and qualify conclusions when evidence or browsing is unavailable.
-5. Never claim that no one has done the topic. Use calibrated wording such as「在本次搜尋範圍內，未找到高度相同的公開研究」.
+1. Read every artifact the user provided with a suitable tool. If a link, video or file cannot be opened, say so; never pretend to have seen it.
+2. Search current, authoritative sources before making factual claims, in two lanes:
+   - **Regional lane:** past science fair records and official guidance for the user's region (see `references/localization.md`).
+   - **International lane:** peer-reviewed research, universities, museums, government agencies, technical standards and well-documented student projects.
+3. Search synonyms, mechanism terms, material terms, measurement terms and application terms, not only the user's keywords. Search in the regional language and in English.
+4. Keep a compact evidence ledger: verified evidence, user claims, assumptions, safety constraints, search boundary, open uncertainties.
+5. Never claim that nobody has done the topic. Use the calibrated sentence for the output language in `references/localization.md`.
+6. If web search is unavailable, say so, mark every prior-work judgment as unverified, and lower the novelty confidence.
 
 ### 2. Mandatory novelty/overlap gate
 
-Before scoring candidates, read and apply `references/novelty-overlap-gate.md`.
+Before scoring, read and apply `references/novelty-overlap-gate.md`. Produce:
 
-Mandatory outputs:
+- a regional + international prior-work matrix;
+- the strongest 3–8 comparable works;
+- overlap level O0–O4 and novelty gate N0–N3;
+- an explicit research-gap statement;
+- a do-not-repeat list of saturated variables and methods;
+- the contribution type: mechanism, interaction, measurement, analysis, design, robustness/stability, context, replication or external validation.
 
-- a Taiwan + international prior-work matrix;
-- strongest 3–8 comparable works;
-- overlap level O0–O4;
-- novelty gate N0–N3;
-- explicit research-gap statement;
-- a `do-not-repeat` list of saturated variables/methods;
-- the exact contribution type: mechanism, interaction, measurement, analysis, design, robustness/stability, context, replication, or external validation.
-
-Rules:
-
-- O0–O1 can proceed when the gap is clear.
-- O2 can proceed only as a conditional pass and the new dimension must appear explicitly in the title, purposes, experiments, and success criteria.
-- O3 requires redesign and a new search before candidate handoff.
-- O4 must be rejected or replaced.
-- Technology such as AI, Arduino, ESP32, sensors, dashboards, 3D printing, or heatmaps is not novelty by itself.
+O0–O1 may proceed. O2 proceeds only as a conditional pass with the new dimension written into the title, purposes, experiments and success criteria. O3 needs redesign and a new search. O4 is rejected or replaced. AI, Arduino, ESP32, sensors, dashboards, 3D printing or heatmaps are never novelty by themselves.
 
 ### 3. Diagnose the seed
 
-Identify the observable phenomenon, real-world problem, suspected mechanism, manipulable variables, measurable outcomes, control condition, student-operable work, and likely limitations.
+Identify the observable phenomenon, real-world problem, likely mechanism, manipulable variables, measurable outcomes, control condition, what the student can operate, and likely limits. Apply the hard gates in `references/evaluation-framework.md` before scoring: safety and ethics, testability, student ownership, resources, data quality, defensible novelty, completion time. Redesign or reject hazardous, untestable, adult-operated or purely demonstrative work.
 
-Apply these hard gates before scoring: safety and ethics, testability, student ownership, resources, data quality, defensible novelty, and completion time. Redesign or reject hazardous, untestable, adult-operated, or purely demonstrative work. Follow `references/evaluation-framework.md`.
+### 4. Compare and evolve
 
-### 4. Search comparison and evolution
-
-Build a concise comparison table containing source/year, tested variables, method/measurement, key finding, overlap, remaining gap, and source quality. When the seed is common, descriptive, too broad, weakly measurable, or highly overlapping, use `references/research-evolution-engine.md` to move the project toward a different question rather than merely adding more variables.
-
-Improve ideas through mechanism, interaction, measurement quality, controls, robustness, local context, prototype iteration, prediction, or external validation. Technology is allowed only when it improves evidence quality or enables a genuinely new test.
+Build a comparison table (source/year, tested variables, method, key finding, overlap, remaining gap, source quality). When the seed is common, descriptive, too broad, hard to measure or highly overlapping, use `references/research-evolution-engine.md` to move toward a different question rather than adding variables.
 
 ### 5. Offer exactly 3–5 candidates
 
-Generate **3–5 distinct, safe, feasible candidates** that pass or conditionally pass the novelty gate. Each must differ in a meaningful contribution: mechanism, interaction, variable, measurement, context, prototype, analysis, robustness, or validation—not just wording.
-
-For every candidate, provide:
-
-- candidate label and formal title;
-- central question and proposed evidence;
-- novelty/gap statement;
-- overlap level and novelty-gate result;
-- hard-gate status;
-- scores (1–5): researchability, mechanism depth, novelty, elementary suitability, student ownership, measurability, experimental control, safety, cost/material access, real-world value, and science-fair potential;
-- approximate duration, key equipment, largest risk, and one-sentence fallback.
-
-Use the exact output structure in `references/candidate-selection-template.md`. Recommend one primary candidate, but do not hide the alternatives.
+Each candidate must be safe, feasible, pass or conditionally pass the novelty gate, and differ in a real contribution (mechanism, interaction, variable, measurement, context, prototype, analysis, robustness, validation), not only in wording. For each, give: label and title, central question and evidence, gap statement, overlap level and gate result, hard-gate status, 1–5 scores on the eleven dimensions in the framework, approximate duration, key equipment, biggest risk and a one-line fallback. Use `references/candidate-selection-template.md`. Recommend one, without hiding the others.
 
 ### 6. Selection handoff
 
-End Phase 1 by presenting the candidates as clearly separable choices and request one selection. If the runtime provides a native choice control, use it; otherwise instruct the user to reply with `選 A`–`選 E` or paste the chosen title. Do not imply that static Markdown text creates UI buttons.
+End Phase 1 with clearly separate choices and ask for one selection. Use a native choice control if the agent has one; otherwise use the localized selection line from `references/localization.md`. Do not imply that Markdown creates buttons.
 
-## Phase 2 — Complete Prework Book
+## Phase 2 — Complete research plan
 
-When a candidate is selected:
+1. Re-open the selected candidate and refresh any time-sensitive sources.
+2. Re-run the novelty/overlap gate on the final title and method. If overlap rises to O3/O4, stop, redesign and return to Phase 1.
+3. Read and apply before drafting: `references/novelty-overlap-gate.md`, `references/evaluation-framework.md`, `references/research-evolution-engine.md`, `references/prework-report-template.md`, `references/quality-validation-checklist.md`.
+4. Write one complete, internally consistent pre-experiment research plan with the section order in `references/prework-report-template.md` and the localized headings for the output language. Follow the regional report conventions in `references/localization.md` (for example Taiwan's 作品說明書 style).
+5. **No Discussion or Conclusion section.** The plan may state predicted patterns and pre-defined interpretation rules, never invented results.
+6. Map every purpose to an experiment, dependent variable, measurement method, blank record table and graph. State units, repeats, calibration, order control, invalid-data rules and stopping rules.
+7. For prototypes or optimization, define baseline, objective metrics, trade-offs, robustness tests and external validation before data collection.
+8. Cite in APA 7 (or the style the user's competition requires). Every in-text citation appears in the reference list, under the localized reference heading.
+9. Run the validation checklist, repair contradictions, and end with Ready / Conditionally ready / Not ready (localized), the main remaining uncertainty and the first pilot-test requirement.
 
-1. Re-open the selected candidate record and refresh any time-sensitive sources needed for the report.
-2. Re-run the novelty/overlap gate against the finalized title and method. If new evidence raises overlap to O3/O4, stop, redesign, and return to Phase 1.
-3. Read and apply all of these references before drafting:
-   - `references/novelty-overlap-gate.md`
-   - `references/evaluation-framework.md`
-   - `references/research-evolution-engine.md`
-   - `references/prework-report-template.md`
-   - `references/quality-validation-checklist.md`
-4. Produce one complete, internally consistent **科展前置作業作品書**. Include the title, abstract, topic formation, prior-work comparison, research-gap matrix, overlap/gate decision, do-not-repeat list, background/motivation, questions, prediction, purposes, framework, materials, detailed experiments, blank data tables, analysis plan, safety, budget, schedule, risks, validation plan, references, and next actions.
-5. **Do not include「討論」or「結論」sections.** The report may state predicted patterns and pre-defined interpretation criteria, but must not present invented results or a completed conclusion.
-6. Map every purpose to an experiment, dependent variable, measurement method, blank record table, and graph. State units, repeats, calibration, randomization/order control, invalid-data rules, and stopping rules.
-7. For projects with prototypes or optimization, define baseline, objective metrics, trade-offs, robustness/stability tests, and external validation before data collection.
-8. Use APA 7 citations; every in-text citation must appear under `參考文獻`.
-9. Run the validation checklist, repair contradictions, and finish with `Ready`, `Conditionally ready`, or `Not ready`, including the most important remaining uncertainty and the first pilot-test requirement.
+## Stage gates
 
-## Stage Gates for Prework
+- **G0 Prior work & novelty:** regional + international search done; overlap matrix, O-level, N-level, gap and do-not-repeat list explicit.
+- **G1 Research alignment:** title → question → purposes → experiments → measurements → analysis consistent.
+- **G2 Apparatus & logistics:** materials, calibration, sourcing, safety and student-operable steps defined.
+- **G3 Pilot readiness:** baseline, pilot, repeatability threshold, invalid-data and stopping rules ready.
 
-Use these explicit gates in complete prework books:
+Formal experiments start only when G0–G3 pass or each conditional item has a written acceptance criterion.
 
-- **G0 Prior-work & novelty:** Taiwan + international search complete; overlap matrix, O-level, N-level, research gap, and do-not-repeat list are explicit.
-- **G1 Research alignment:** title → core question → purposes → experiments → measurements → analysis is internally consistent.
-- **G2 Apparatus & logistics:** materials, apparatus, calibration, sourcing, safety, and student-operable steps are defined.
-- **G3 Pilot readiness:** baseline, pilot procedure, repeatability threshold, invalid-data rules, and stopping rules are ready.
+## Output format
 
-Formal experiments may begin only when G0–G3 pass or when any conditional item has a documented acceptance criterion.
+- Phase 1: evidence ledger → seed diagnosis and prior-work table → candidate comparison table → candidate cards → recommendation → selection line.
+- Phase 2: the full plan in template order, ending with the validation verdict line.
+- Worked examples of both phases are in `examples/`.
 
-## Safety and Integrity
+## Safety and integrity
 
-Do not recommend uncontrolled fire, high voltage, pressure vessels, toxic/corrosive chemicals, pathogens or mold culture, bodily fluids, medicines, ecological release, vertebrate harm, privacy-sensitive human data, or unsupported health claims. Substitute safer materials, sealed systems, simulations, low-voltage kits, or teacher-prepared components where possible.
+Do not recommend uncontrolled fire, high voltage, pressure vessels, toxic or corrosive chemicals, pathogens or mold culture, bodily fluids, medicines, ecological release, harm to vertebrates, privacy-sensitive human data or unsupported health claims. Offer safer materials, sealed systems, simulations, low-voltage kits or teacher-prepared components instead. Where humans, animals, living organisms, chemicals, heat, electricity, outdoor collection, personal data or public claims are involved, mark the step that needs adult or teacher review. Follow any stricter rule of the user's competition.
 
-For projects involving humans, animals, biological growth, chemicals, heat, electricity, outdoor collection, personal data, or public claims, identify the point that requires human review and propose safer substitutions where appropriate. Before delivering a selected project plan, verify that each research purpose maps to an experiment, each experiment identifies its variables and measurements, each safety risk has a mitigation, and each citation has a reference entry.
-
-Never fabricate sources, findings, measurements, precision, product specifications, novelty, or award predictions. Prefer a narrow, measurable, student-owned investigation over a broad or fashionable topic.
+Never fabricate sources, findings, measurements, precision, product specifications, novelty or award predictions. Prefer a narrow, measurable, student-owned investigation over a broad or fashionable one.

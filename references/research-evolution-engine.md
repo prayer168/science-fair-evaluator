@@ -1,4 +1,4 @@
-# Research Evolution Engine（研究演化引擎）
+# Research Evolution Engine
 
 ## Purpose
 
@@ -10,7 +10,7 @@ The goal is not to make the topic sound newer. The goal is to create a stronger 
 
 Always summarize the redesign with:
 
-`原始題材 → 問題診斷 → 升級策略 → 新研究缺口 → 最終題目`
+`starting seed → diagnosis → upgrade strategy → new research gap → final title` (render the labels in the output language)
 
 ## Step 1 — Diagnose the Weakness
 

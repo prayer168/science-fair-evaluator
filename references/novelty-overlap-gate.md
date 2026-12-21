@@ -1,4 +1,6 @@
-# Novelty & Overlap Gate（撞題檢核）
+# Novelty & Overlap Gate
+
+Render headings and fixed sentences in the output language with `localization.md`.
 
 Use this gate before candidate scoring and again before writing a complete prework book.
 
@@ -6,12 +8,12 @@ Use this gate before candidate scoring and again before writing a complete prewo
 
 Search at minimum:
 
-1. Taiwan National Science Fair / NTSEC records, including title variants and conceptually similar projects.
-2. Local/regional science-fair or school competition records when discoverable.
+1. National science fair records for the user's region (see the regional lane in `localization.md`; for Taiwan, the National Primary and High School Science Fair archive run by NTSEC), including title variants and conceptually similar projects.
+2. Local, regional or school competition records when discoverable.
 3. Peer-reviewed academic literature and university/government technical reports.
 4. Relevant patents, engineering demonstrations, standards, or educational projects only when they materially affect novelty.
 
-Search not only the seed keyword. Also search synonyms, mechanism terms, materials, measurement variables, application terms, and likely historical names.
+Search in the regional language and in English. Search not only the seed keyword. Also search synonyms, mechanism terms, materials, measurement variables, application terms, and likely historical names.
 
 ## 2. Prior-work matrix
 
@@ -56,9 +58,9 @@ The following alone are **not** sufficient novelty:
 
 ## 5. Novelty claim calibration
 
-Never write “first,” “no one has studied,” “world first,” or equivalent unless supported by an exhaustive, defensible review. Prefer:
+Never write “first,” “no one has studied,” “world first,” or equivalent in any language unless supported by an exhaustive, defensible review. Use the calibrated novelty sentence for the output language in `localization.md`, for example:
 
-> 在本次檢索到的臺灣歷屆科展與相關學術文獻範圍內，既有研究多聚焦於＿＿；較少同時探討＿＿，因此本研究將＿＿作為主要研究缺口。
+> Within the science fair records and research literature searched for this review, existing work mostly focuses on ___; few studies examine ___ together with ___, so this project takes ___ as its main research gap.
 
 State the search boundary and important unresolved uncertainty.
 
