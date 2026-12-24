@@ -1,0 +1,10 @@
+version: 2.0.0
+summary: Turns a rough science fair idea into 3–5 safe, non-duplicate research directions for elementary and middle-school students and writes a full pre-experiment plan for the one you pick, in your language.
+tags: [education, science-fair, teachers, research-planning, multilingual]
+keywords: [science fair, project ideas, novelty check, prior work, research plan, elementary school, 科展, 自由研究]
+use_cases:
+  - Check whether a science fair topic has already been done and how to make it new
+  - Turn a classroom observation or link into 3–5 measurable project options
+  - Write a complete pre-experiment research plan with experiments, record tables, safety and budget
+  - Make a one-page student topic card the student can follow alone
+  - Help students in Taiwan, Japan or English-speaking countries follow local fair conventions

@@ -1,352 +1,187 @@
-# 國小科學展覽前置作業作品書模板（不含討論與結論）
+# Phase-2 template: pre-experiment research plan (no Discussion or Conclusion)
 
-Use this template after evaluation and topic selection. Write in Traditional Chinese by default. The report is a research plan, so never present expected outcomes as completed findings.
+Use this template after evaluation and topic selection. Write in the output language chosen in `SKILL.md` section 0 and render every heading with the IDs in `localization.md` (S0–S18, SV). Follow the regional report conventions listed there. The document is a research plan, so never present expected outcomes as completed findings.
 
-## 封面資訊
+## S0 Cover information
 
-- 科別
-- 組別
-- 作品名稱
-- 關鍵詞（最多三個）
+- Field or category (use the competition's own category names when known)
+- Division or grade band
+- Project title
+- Keywords (up to three)
 
-Avoid identifying information when the document may later become a competition submission.
+Avoid identifying information when the document may become a competition submission.
 
-## 摘要（300 字以內）
+## S1 Abstract
 
-State:
+Keep to the competition limit, or by default about 300 Chinese characters, 200 English words or 400 Japanese characters. State the phenomenon or real-world problem, core question, proposed method, expected data type and intended contribution. Use future-oriented wording (「本研究擬……」, "This project will…", 「本研究では…を調べる予定である」).
 
-- phenomenon or real-world problem;
-- core question;
-- proposed method;
-- expected data type;
-- intended contribution.
+## S2 Topic formation, overlap check and evaluation
 
-Use future-oriented language such as「本研究擬……」。
-
-## 壹、題目形成、撞題檢核與評估
-
-### 一、原始題材
+### S2.1 Starting seed
 
 Summarize the user's starting point.
 
-### 二、檢索範圍與關鍵詞
+### S2.2 Search scope and keywords
 
 List:
 
-- Taiwan science-fair databases and local records searched;
-- academic databases / journals / technical sources searched;
-- exact keywords, synonyms, mechanism terms, material terms, and application terms;
+- regional science fair records and local archives searched;
+- academic databases, journals and technical sources searched;
+- exact keywords, synonyms, mechanism, material and application terms, in the regional language and in English;
 - search date and important limits.
 
-### 三、相似研究／研究缺口矩陣
+### S2.3 Prior-work / research-gap matrix
 
-| 類型 | 來源與年份 | 題名 | 已測試變因 | 方法與測量 | 分析指標 | 原型／驗證 | 主要發現 | 與本題重疊 | 尚可研究之處 | 來源品質 |
+| Type | Source and year | Title | Variables tested | Method and measurement | Analysis index | Prototype / validation | Main finding | Overlap with this project | What is still open | Source quality |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-Identify the strongest 3–8 comparable works and explicitly synthesize the **union of what is already known**.
+Identify the strongest 3–8 comparable works and synthesize the **union of what is already known**.
 
-### 四、Overlap / Novelty Gate
+### S2.4 Overlap / novelty gate
 
-Report:
+Report the overlap level (O0–O4), novelty gate (N0–N3), a defensible gap statement, the do-not-repeat list and the exact contribution type. If O3 or O4, stop this version and redesign first.
 
-- overlap level: O0–O4;
-- novelty gate: N0–N3;
-- defensible research-gap statement;
-- `do-not-repeat` list of saturated variables/methods;
-- exact contribution type.
+### S2.5 Research evolution record
 
-If O3 or O4, do not continue this version of the prework book. Redesign first.
+`Starting seed → overlap found → diagnosis → upgrade strategy → new research gap → final title` (render the arrow labels in the output language).
 
-### 五、Research Evolution Record
+### S2.6 Candidate comparison
 
-`原始題材 → 撞題發現 → 問題診斷 → 升級策略 → 新研究缺口 → 最終題目`
+Include hard-gate results, overlap level, novelty gate and scores.
 
-### 六、候選題目比較
+### S2.7 Recommended title
 
-Include hard-gate results, overlap level, novelty gate, and scores.
+Choose one primary title and explain why. Add one fallback only when the primary topic has a meaningful supply, season, weather or equipment risk.
 
-### 七、最推薦題目
+## S3 Background and motivation
 
-Choose one primary title and explain why. Include one fallback only when the primary topic has a meaningful supply, seasonality, weather, or equipment risk.
+Default length 500–1000 Chinese characters, 350–700 English words or 800–1500 Japanese characters, unless the competition sets another. Integrate daily-life or local context, scientific mechanism, authoritative and academic evidence, prior science fair overlap, the research gap, and feasibility for the chosen grade band. Use author–year citations throughout. Avoid unsourced phrases such as "many studies show".
 
-## 貳、研究背景與動機（500–1000 字）
+## S4 Research question, prediction and purposes
 
-Integrate:
+1. **Core question:** one precise, testable question visibly different from the strongest prior work.
+2. **Sub-questions:** only those the planned experiments can answer.
+3. **Prediction or hypothesis:** the predicted pattern and its scientific reason. A descriptive project may use a prediction instead of a causal hypothesis.
+4. **Purposes:** 3–6 concise purposes. Each maps to evidence in the method section, and at least one embodies the selected research gap.
 
-- daily-life or local context;
-- scientific mechanism;
-- authoritative and academic evidence;
-- prior science fair overlap;
-- research gap;
-- elementary-school feasibility and significance.
+## S5 Research framework
 
-Use author–year citations throughout. Avoid unsourced phrases such as「許多研究顯示」。
+Show, as a list, table or Mermaid diagram: real problem → mechanism → prior-work boundary → research gap → variables → experiments → measurement → analysis → prototype or field validation → final judgment.
 
-## 參、研究問題、假設與研究目的
+Include this alignment table:
 
-### 一、核心研究問題
-
-Write one precise, testable question that is visibly different from the strongest prior work.
-
-### 二、子問題
-
-List only questions that the planned experiments can answer.
-
-### 三、假設或預測
-
-State the predicted pattern and scientific reason. A descriptive project may use a prediction instead of a causal hypothesis.
-
-### 四、研究目的
-
-List 3–6 concise purposes. Every purpose must map to evidence in the method section and at least one purpose must embody the selected research gap.
-
-## 肆、研究架構
-
-Provide a flow list, table, or Mermaid diagram showing:
-
-- real problem;
-- mechanism;
-- prior-work boundary;
-- research gap;
-- variables;
-- experiments;
-- measurement;
-- analysis;
-- prototype or field validation;
-- final judgment.
-
-Also include this alignment table:
-
-| 研究目的 | 對應實驗 | 應變變因 | 測量方法 | 紀錄表 | 分析圖表 | 與既有研究差異 |
+| Research purpose | Experiment | Dependent variable | Measurement method | Record table | Analysis graph | Difference from prior work |
 |---|---|---|---|---|---|---|
 
-## 伍、材料、工具與設備
+## S6 Materials, tools and equipment
 
-Separate:
+Separate must-have materials, measurement tools, safety equipment, optional advanced tools and low-cost substitutes. For each item give quantity, specification, accuracy or resolution where relevant, source and reuse potential.
 
-- must-have materials;
-- measurement tools;
-- safety equipment;
-- optional advanced tools;
-- low-cost substitutes.
+## S7 Procedures and methods
 
-For each item, state quantity, specification, expected accuracy or resolution when relevant, source, and reuse potential.
+Generate experiments directly from the purposes: **1–3 scientifically necessary experiments per purpose**, never extra experiments to reach a quota. Number experiments in sequence across the plan.
 
-## 陸、研究過程與方法
+### Required content of every experiment
 
-Generate experiments directly from the research purposes. Use **1–3 scientifically necessary experiments per purpose**. Do not invent redundant experiments to reach a quota.
+1. Experiment name
+2. Purpose it serves
+3. Aim and design rationale
+4. Independent, dependent and controlled variables
+5. Control and experimental groups
+6. Sample size and number of repeats
+7. Materials, specifications and equipment
+8. Pilot test or calibration
+9. Numbered, detailed steps
+10. Units, timing, frequency and resolution of measurements
+11. Blank record table
+12. Suggested graphs
+13. Exclusion, stop or redo conditions
+14. Likely errors and how they are controlled
+15. Safety, clean-up and disposal
+16. Difference from the closest prior work
+17. Contribution to the research gap
+18. Success / failure criteria
 
-Number experiments sequentially across the report.
+### 18-field architecture table
 
-### 每個實驗必備內容
+Keep one table per experiment with the 18 fields listed in `localization.md` section 6 (research purpose … success criterion and next step).
 
-1. 實驗名稱
-2. 對應研究目的
-3. 實驗目的與設計理由
-4. 操縱變因、應變變因、控制變因
-5. 對照組與實驗組
-6. 樣本數與重複次數
-7. 材料、規格與設備
-8. 前導試驗或校正方法
-9. 編號式詳細步驟
-10. 測量單位、時間、頻率與解析度
-11. 空白實驗紀錄表
-12. 建議圖表
-13. 排除、停止或重做條件
-14. 可能誤差與控制方法
-15. 安全、清理與廢棄方式
-16. 與最相似既有研究的差異
-17. 本實驗對研究缺口的貢獻
-18. 成功／失敗判定標準
+### Step rules
 
-### 18 欄位研究架構總表
-
-For each experiment, maintain these 18 fields:
-
-| # | 欄位 |
-|---:|---|
-| 1 | 研究目的 |
-| 2 | 實驗編號／名稱 |
-| 3 | 核心問題 |
-| 4 | 科學機制 |
-| 5 | 操縱變因 |
-| 6 | 應變變因 |
-| 7 | 控制變因 |
-| 8 | 對照組／基準線 |
-| 9 | 實驗組 |
-| 10 | 樣本數／重複次數 |
-| 11 | 材料與設備 |
-| 12 | 校正／前導試驗 |
-| 13 | 操作步驟 |
-| 14 | 原始資料欄位與單位 |
-| 15 | 分析方法／圖表 |
-| 16 | 無效資料、停止與重做規則 |
-| 17 | 與既有研究差異／研究缺口 |
-| 18 | 成功判定與下一步 |
-
-### 步驟規則
-
-- Steps must be student-operable.
-- State the exact point where measurements occur.
+- Steps must be operable by the student.
+- State exactly when each measurement happens.
 - Label adult-only preparation.
-- Include calibration, blank, baseline, or pilot tests when needed.
-- Avoid changing multiple major variables at once unless the design explicitly studies interactions.
+- Include calibration, blank, baseline or pilot tests when needed.
+- Do not change several major variables at once unless the design studies interactions.
 - Preserve raw data and original photos.
-- Do not repeat saturated variables merely to increase experiment count.
+- Do not repeat saturated variables to increase the experiment count.
 
-## 柒、資料處理與分析
+## S8 Data processing and analysis
 
-Include:
+Include raw-data structure; missing, invalid and outlier rules; averages and spread; normalization formulas; graph choice; a suitable comparison method; uncertainty and resolution; criteria that support, weaken or falsify the prediction; alternative explanations.
 
-- raw-data structure;
-- missing, invalid, and outlier rules;
-- averages and variation;
-- normalization formulas;
-- graph selection;
-- suitable statistical comparison;
-- uncertainty and measurement resolution;
-- criteria that support, weaken, or falsify the prediction;
-- alternative explanations.
+For engineering or optimization projects also include baseline performance, objective metrics, trade-offs, robustness across conditions and external validation. Use methods the student can explain; advanced statistics are optional, not decoration.
 
-For optimization or engineering projects also include:
+## S9 Prototype or real-world validation
 
-- baseline performance;
-- objective metrics;
-- trade-offs between metrics;
-- robustness/stability across conditions;
-- external validation.
+Include when applicable: prototype 1 → test → evidence → redesign → prototype 2; artificial vs natural conditions; lab test → school or field validation; training data → unseen validation data; low-cost instrument vs reference instrument. State success criteria before testing and compare against a baseline.
 
-Use methods students can explain. Advanced statistics are optional, not decorative requirements.
+## S10 Sourcing, building and calibrating equipment
 
-## 捌、原型設計或真實情境驗證
+Give likely shops or sources, search keywords in the regional language, school and household sources, specifications and substitutes, home-made construction, adult-only preparation, calibration and setup, labelling and storage, maintenance, cleaning and disposal.
 
-Include this section when applicable.
+## S11 Safety, ethics and environmental risk
 
-Possible structures:
-
-- prototype 1 → test → evidence → redesign → prototype 2;
-- artificial condition → natural condition comparison;
-- laboratory test → school or field validation;
-- model training data → unseen validation data;
-- low-cost instrument → reference instrument comparison.
-
-State success criteria before testing. A prototype must be evaluated against a baseline and not only described.
-
-## 玖、材料與設備取得、製作及校正
-
-Provide:
-
-- purchase locations or likely sources;
-- online search keywords;
-- school and household sources;
-- specifications and substitutes;
-- homemade construction method;
-- adult-only preparation;
-- calibration and setup;
-- labeling and storage;
-- maintenance, cleaning, and disposal.
-
-## 拾、安全、倫理與環境風險
-
-| 風險來源 | 可能事故或影響 | 嚴重度 | 預防方式 | 防護用品 | 成人專責 | 緊急處理 | 廢棄或復原方式 | 較安全替代方案 |
+| Risk source | Possible accident or impact | Severity | Prevention | Protective equipment | Adult responsibility | Emergency response | Disposal or restoration | Safer alternative |
 |---|---|---:|---|---|---|---|---|---|
 
-Address chemicals, heat, fire, electricity, pressure, sharp tools, biological materials, allergies, privacy, human participation, animal welfare, habitat disturbance, and waste when relevant.
+Cover chemicals, heat, fire, electricity, pressure, sharp tools, biological material, allergies, privacy, human participants, animal welfare, habitat disturbance and waste when relevant.
 
-## 拾壹、預期結果與判讀規則
+## S12 Expected patterns and interpretation rules
 
-Describe only the pre-defined decision rules:
+Describe only pre-defined rules: the expected pattern, plausible alternative patterns and their explanations, confounders, limitations, the follow-up experiment, and what result would show that the claimed contribution does **not** beat the baseline. No Discussion or Conclusion section, and no invented numbers.
 
-- expected pattern;
-- plausible alternative patterns and their possible explanations;
-- confounding factors;
-- limitations;
-- follow-up experiment;
-- what result would show that the claimed innovation does **not** improve on the baseline.
+## S13 Feasibility, budget and schedule
 
-Do not write a Discussion or Conclusion section. Do not fabricate numerical results.
+Budget table:
 
-## 拾貳、可行性、預算與時程
-
-### 一、預算表
-
-| 項目 | 規格 | 數量 | 單價估計 | 小計 | 必要性 | 替代方案 |
+| Item | Specification | Qty | Estimated unit price | Subtotal | Necessity | Alternative |
 |---|---|---:|---:|---:|---|---|
 
-### 二、時程
+Use the local currency of the region.
 
-Include:
+Schedule: literature and overlap search, design, material preparation, pilot, formal trials, redesign or replication, external validation, analysis, report and presentation.
 
-- literature and overlap search;
-- design;
-- material preparation;
-- pilot test;
-- formal trials;
-- redesign or replication;
-- external validation;
-- data analysis;
-- report and presentation.
+Dependencies: season, weather, sample supply, equipment borrowing, permissions and adult help.
 
-### 三、依賴條件
+## S14 Failure modes and fallbacks
 
-Identify seasonality, weather, sample supply, equipment borrowing, permissions, and adult assistance.
-
-## 拾參、失敗模式與備案
-
-| 失敗模式 | 早期警訊 | 可能原因 | 預防 | 修正方式 | 備用實驗或題目 |
+| Failure mode | Early warning sign | Likely cause | Prevention | Fix | Backup experiment or topic |
 |---|---|---|---|---|---|
 
-## 拾肆、科展亮點與競爭力強化
+## S15 Strengths and how to sharpen them
 
-Explain how the project demonstrates:
+Explain how the project shows scientific mechanism, reliable measurement, fair controls, student ownership, iteration, a defensible difference from prior work, robustness or validation, local relevance, honest limits and clear visual evidence. Use calibrated language and never promise awards.
 
-- scientific mechanism;
-- reliable measurement;
-- fair controls;
-- student ownership;
-- iterative improvement;
-- a defensible difference from prior work;
-- robustness or validation;
-- local relevance;
-- honest limitations;
-- clear visual evidence.
+## S16 Stage gates
 
-Use calibrated language. Do not promise awards.
+Report G0 (prior work and novelty), G1 (research alignment), G2 (apparatus and logistics), G3 (pilot readiness) as defined in `SKILL.md`. Formal trials start only after G0–G3 pass or conditional items have explicit acceptance criteria.
 
-## 拾伍、Stage Gates
+## S17 References
 
-Report explicitly:
+APA 7 unless the competition requires another style. Rules:
 
-- **G0 Prior-work & novelty** — Taiwan + international comparison, overlap matrix, O-level, N-level, gap, do-not-repeat list.
-- **G1 Research alignment** — title → question → purposes → experiments → measurements → analysis.
-- **G2 Apparatus & logistics** — apparatus, sourcing, calibration, safety, student ownership.
-- **G3 Pilot readiness** — baseline, pilot, repeatability, invalid-data and stopping rules.
+- use the localized heading from `localization.md` (參考文獻 / References / 参考文献);
+- every in-text citation appears in the list, and every listed source supports the plan;
+- include regional and international evidence when available;
+- distinguish academic, official, technical, educational and student-project sources;
+- include DOI or accessible URL when available, inside the full entry;
+- never output a bare link list or invent missing bibliographic details.
 
-Formal trials start only after G0–G3 pass or conditional items have explicit acceptance criteria.
-
-## 拾陸、參考文獻
-
-Use APA 7 style.
-
-Rules:
-
-- heading must be `參考文獻`;
-- every in-text citation appears in the list;
-- every listed source supports the report;
-- include domestic and international evidence when available;
-- distinguish academic, official, technical, educational, and student-project sources;
-- include DOI or accessible URL when available;
-- do not output a bare link list;
-- do not fabricate incomplete bibliographic details.
-
-## 拾柒、下一步行動
+## S18 Next actions
 
 End with 3–5 ranked, concrete actions.
 
-## Final Validation
+## SV Final validation
 
-Run `quality-validation-checklist.md` and add:
-
-- validation verdict: Ready / Conditionally ready / Not ready;
-- most important remaining uncertainty;
-- first item that must be verified through a pilot test.
+Run `quality-validation-checklist.md`, then add one line with the localized verdict (Ready / Conditionally ready / Not ready), the most important remaining uncertainty and the first item to verify in a pilot test.

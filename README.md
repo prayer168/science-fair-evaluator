@@ -2,11 +2,26 @@
 
 `science-fair-evaluator` 是一套專為臺灣國小科展設計的 AI Skill，協助教師與學生從題目萌芽、相似研究搜尋、科展可行性評估、研究演化、實驗設計、資料分析，到完整前置作業報告書的產出。
 
-目前版本：`1.3.1`
+目前版本：`2.0.0`
 
 > 核心研究鏈：**真實問題 → 科學機制 → 可量測方法 → 實驗或原型 → 數據分析 → 真實情境驗證**
 
 這個 Skill 不只回答「這個題目能不能做」，更重要的是辨識普通、重複、過度廣泛、難以量測、科技裝飾化或不適合國小學生操作的方向，並將它們轉化為具有探究性、學生主體性、可重複量測與可辯護創新的科展研究。
+
+
+## 多國語言（v2.0.0 起）
+
+技能會依使用者訊息的語言回答，內建三套模板：
+
+- **繁體中文**：臺灣全國科展與縣市科展慣例，作品說明書格式、「參考文獻」。
+- **English**: school, district, state or national fair conventions in the user's country; APA 7 "References".
+- **日本語**：地域の科学作品展・自由研究コンクールの慣例、「参考文献」。
+
+其他語言會依英文模板翻譯，結構不變。也支援國中年段，並可在作品書完成後產出一頁式學生版題目卡。標題對照、固定句與各地區要先查的科展資料在 `references/localization.md`，三種語言的範例在 `examples/`。
+
+## 上架 Agensi
+
+上傳用 zip 由 `python3 tools/build-agensi-zip.py` 產生到 `dist/`，只包含 `SKILL.md`、`references/`、`examples/` 與買家說明 `agensi/PACKAGE_README.md`，不含 GitHub 連結。上架草稿在 `agensi/LISTING.md`，授權選項在 `agensi/LICENSE-OPTIONS.md`。
 
 ---
 
@@ -358,14 +373,35 @@ science-fair-evaluator/
 ├── VERSION
 ├── version.md
 ├── CHANGELOG.md
+├── LICENSE
 ├── agents/
 │   └── openai.yaml
-└── references/
-    ├── evaluation-framework.md
-    ├── candidate-selection-template.md
-    ├── prework-report-template.md
-    ├── quality-validation-checklist.md
-    └── research-evolution-engine.md
+├── references/
+│   ├── localization.md
+│   ├── student-card-template.md
+│   ├── novelty-overlap-gate.md
+│   ├── evaluation-framework.md
+│   ├── candidate-selection-template.md
+│   ├── prework-report-template.md
+│   ├── quality-validation-checklist.md
+│   └── research-evolution-engine.md
+├── examples/
+│   ├── README.md
+│   ├── phase1-walkthrough.en.md
+│   ├── phase1-walkthrough.zh-Hant.md
+│   ├── phase1-walkthrough.ja.md
+│   ├── phase2-plan-excerpt.en.md
+│   ├── phase2-plan-excerpt.zh-Hant.md
+│   ├── phase2-plan-excerpt.ja.md
+│   ├── student-card.zh-Hant.md
+│   └── student-card.en.md
+├── agensi/
+│   ├── PACKAGE_README.md
+│   ├── LISTING.md
+│   ├── LICENSE-OPTIONS.md
+│   └── frontmatter-extra.yaml
+└── tools/
+    └── build-agensi-zip.py
 ```
 
 ### 檔案用途
@@ -375,6 +411,9 @@ science-fair-evaluator/
 - `VERSION`：供程式或腳本讀取的單行版本號。
 - `version.md`：人類可閱讀的完整版本演進紀錄。
 - `CHANGELOG.md`：精簡發布紀錄。
+- `references/localization.md`：多國語言標題、固定句與各地區科展慣例。
+- `examples/`：三種語言的完整範例。
+- `agensi/`、`tools/`：Agensi 上架用說明、草稿與打包腳本（不會放進上傳 zip）。
 - `references/evaluation-framework.md`：評分、Stage Gates 與題目選擇規準。
 - `references/research-evolution-engine.md`：研究演化與題目升級方法。
 - `references/candidate-selection-template.md`：第一階段的候選題目比較與選擇格式。
@@ -412,6 +451,8 @@ science-fair-evaluator/
 ---
 
 ## 授權與貢獻
+
+本技能採用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)（姓名標示-非商業性）授權，全文見 `LICENSE`。可在非商業目的下使用與改作，須標示作者；未經作者同意不得販售本技能或改作版本。透過 Agensi 取得的版本另依 Agensi 買家條款，不得轉散布。
 
 此 Repository 可持續擴充新的評估規準、研究模板與範例。提交修改前，請確認：
 

@@ -5,7 +5,8 @@ Run this checklist after drafting a full evaluation or prework report. Repair fa
 ## A. Evidence Integrity
 
 - [ ] Current or changeable facts were verified.
-- [ ] Prior-work search includes Taiwan science-fair records and international academic/technical sources when available.
+- [ ] Prior-work search includes science fair records for the user's region and international academic/technical sources when available.
+- [ ] Search used the regional language and English.
 - [ ] Search used synonyms, mechanism terms, materials, measurements, and application terms—not only the exact title keyword.
 - [ ] Source types are distinguished: academic, official, technical, educational, student project.
 - [ ] No citation, result, DOI, author, year, URL, or novelty claim was invented.
@@ -29,7 +30,7 @@ Run this checklist after drafting a full evaluation or prework report. Repair fa
 
 Verify this chain for every major item:
 
-`題目 → 研究問題 → 研究目的 → 實驗 → 應變變因 → 測量方法 → 紀錄表 → 圖表 → 判讀`
+`title → research question → purposes → experiments → dependent variables → measurement methods → record tables → graphs → interpretation`
 
 - [ ] Every research purpose has corresponding evidence.
 - [ ] Every experiment supports a listed purpose.
@@ -63,7 +64,9 @@ When applicable:
 - [ ] External or real-world validation is planned.
 - [ ] Success and failure criteria are defined before data collection.
 
-## F. Elementary-School Appropriateness
+## F. Grade-Band Appropriateness
+
+- [ ] The grade band is stated and the band rules in `evaluation-framework.md` were applied.
 
 - [ ] Students can explain the core mechanism in age-appropriate language.
 - [ ] Students can perform the central measurements themselves.
@@ -140,7 +143,8 @@ Formal trials must not be described as ready to begin if G0–G3 are unresolved.
 - [ ] Terminology, units, group names, and experiment numbers are consistent.
 - [ ] The report does not present expected results as completed findings.
 - [ ] In-text citations and APA references match.
-- [ ] The reference-section heading is `參考文獻`.
+- [ ] The reference-section heading uses the localized heading in `localization.md`.
+- [ ] All headings, labels, status words and the verdict are in the output language; source titles keep their original language.
 - [ ] No section contains contradictory sample sizes, durations, or material quantities.
 - [ ] No Discussion or Conclusion section is included in a prework report.
 

@@ -2,9 +2,11 @@
 
 ## Evaluation Stance
 
-Treat each input as a possible research seed. A strong elementary-school project should establish this chain:
+Render dimension names and labels in the output language with `localization.md`.
 
-`真實問題 → 科學機制 → 操縱變因 → 可量測結果 → 公平比較 → 重複證據 → 分析與限制 → 情境驗證`
+Treat each input as a possible research seed. A strong project at the student's grade band should establish this chain:
+
+`real problem → scientific mechanism → independent variable → measurable outcome → fair comparison → repeated evidence → analysis and limits → real-world validation`
 
 Prefer narrow, rigorous, student-owned work over broad topics, fashionable technology, or impressive vocabulary.
 
@@ -70,11 +72,27 @@ The project must be finishable with enough time for pilot testing, formal trials
 
 A failed safety, testability, or student-ownership gate disqualifies a candidate from primary recommendation.
 
+## Grade-Band Rules
+
+Apply the band chosen in `SKILL.md` section 0. Hard gates are the same for both bands; only the ceiling of method and analysis changes.
+
+| Aspect | Elementary (about ages 8–12) | Lower-secondary (about ages 12–15) |
+|---|---|---|
+| Question type | One independent variable, a clear comparison | One or two independent variables; simple interactions allowed with a full design |
+| Measurement | Rulers, scales, timers, thermometers, counts, photos | Plus calibrated sensors, data loggers, simple image analysis |
+| Analysis | Averages, range, bar and line graphs | Plus standard deviation or error bars, scatter plots, simple linear trends |
+| Modelling | A rule or ratio the student can explain | A simple formula fitted to data and tested on new data |
+| Repeats | At least 3, ideally 5 | At least 5, with the reason for the number |
+| Prior-work lane | Elementary divisions of regional fairs first | Middle-school divisions first, then elementary and high-school work for overlap |
+| Age-suitability score | Can a child of that age explain and run the core work? | Same question for a student of that age; raise the bar for mechanism depth |
+
+Never raise the band to make an unsafe or adult-run project acceptable.
+
 ## Prior-Work Search
 
 Search before finalizing the topic. Use a balanced mix of:
 
-- Taiwan science fair records and PDFs;
+- science fair records and PDFs for the user's region (see `localization.md`);
 - peer-reviewed papers;
 - government, university, museum, and recognized educational sources;
 - technical or engineering sources;
@@ -85,7 +103,7 @@ Record:
 | Source | Year | Tested question/variables | Method and measurement | Main finding | Overlap | Remaining gap | Source quality |
 |---|---:|---|---|---|---|---|---|
 
-Use calibrated novelty language. Prefer “未找到高度相同的公開研究” over absolute claims such as “從未有人做過”.
+Use calibrated novelty language: the “nothing identical found” sentence in `localization.md`, never absolute claims such as “nobody has ever done this”.
 
 ## Scoring Rubric
 
@@ -101,17 +119,17 @@ Score these dimensions:
 
 | Dimension | Main question |
 |---|---|
-| 可研究性 | Can it become a clear, controlled, answerable investigation? |
-| 科學機制深度 | Does the project investigate why, not only what? |
-| 新穎性 | Is there a defensible contribution? |
-| 國小適切性 | Can students understand and perform the core work? |
-| 學生主體性 | Are student decisions and revisions visible? |
-| 資料可量測性 | Are outcomes measurable with sufficient reliability? |
-| 實驗控制品質 | Are comparisons, controls, repeats, and calibration credible? |
-| 安全與倫理 | Are risks acceptable and responsibly managed? |
-| 成本與材料可得性 | Can the work be completed with realistic resources? |
-| 真實情境價值 | Does the work address a meaningful context or validation need? |
-| 展示與科展競爭力 | Can the evidence be communicated clearly and distinctively? |
+| Researchability | Can it become a clear, controlled, answerable investigation? |
+| Mechanism depth | Does the project investigate why, not only what? |
+| Novelty | Is there a defensible contribution? |
+| Age suitability | Can students in the chosen grade band understand and perform the core work? |
+| Student ownership | Are student decisions and revisions visible? |
+| Measurability | Are outcomes measurable with sufficient reliability? |
+| Experimental control | Are comparisons, controls, repeats, and calibration credible? |
+| Safety and ethics | Are risks acceptable and responsibly managed? |
+| Cost and materials | Can the work be completed with realistic resources? |
+| Real-world value | Does the work address a meaningful context or validation need? |
+| Presentation strength | Can the evidence be communicated clearly and distinctively? |
 
 Always explain low scores with concrete redesign advice.
 
@@ -119,17 +137,17 @@ Always explain low scores with concrete redesign advice.
 
 Default weights may be used when comparison is helpful:
 
-- 可研究性 12%
-- 科學機制深度 10%
-- 新穎性 12%
-- 國小適切性 10%
-- 學生主體性 10%
-- 資料可量測性 12%
-- 實驗控制品質 12%
-- 安全與倫理 10%
-- 成本與材料可得性 5%
-- 真實情境價值 4%
-- 展示與科展競爭力 3%
+- Researchability 12%
+- Mechanism depth 10%
+- Novelty 12%
+- Age suitability 10%
+- Student ownership 10%
+- Measurability 12%
+- Experimental control 12%
+- Safety and ethics 10%
+- Cost and materials 5%
+- Real-world value 4%
+- Presentation strength 3%
 
 Weights are adjustable to the user's context. Do not let the weighted total override a failed hard gate.
 
@@ -150,6 +168,8 @@ Common upgrades:
 - use sensors, AI, Python, or IoT only when they improve evidence quality.
 
 ## Recommended Evaluation Output
+
+This is the content an evaluation must cover. In Phase 1, present it in the order of `candidate-selection-template.md`; items 11–14 and 16 belong to the Phase-2 plan.
 
 1. Input and evidence summary
 2. Go / conditional go / no-go verdict
