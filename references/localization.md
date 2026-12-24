@@ -45,6 +45,12 @@ Replace the region name to match the regional lane actually searched (for exampl
 - `en`: Reply "Choose A", "Choose B" and so on, or paste the title you want turned into the full research plan.
 - `ja`: 「Aにする」「Bにする」のように返信するか、計画書にしたいテーマ名をそのまま貼り付けてください。
 
+### Full-version line (end of quick triage)
+
+- `zh-Hant`: 想看完整的比較表和評分，請回覆「完整版」。
+- `en`: Reply "full version" for the complete comparison table and scores.
+- `ja`: くわしい比較表と点数を見たいときは「くわしく」と返信してください。
+
 ### Validation verdict words
 
 | Code | `zh-Hant` | `en` | `ja` |
@@ -102,6 +108,23 @@ Score-column labels (same order as `evaluation-framework.md`):
 | 成本與材料 | Cost and materials | 費用と材料 |
 | 真實情境價值 | Real-world value | 実生活での価値 |
 | 展示與競爭力 | Presentation strength | 発表での強さ |
+
+Quick-triage headings:
+
+| ID | `zh-Hant` | `en` | `ja` |
+|---|---|---|---|
+| Q1 | 快速判斷 | Quick verdict | ひとことで判定 |
+| Q2 | 已經有人做過的 | Already done | すでにある研究 |
+| Q3 | 三個研究方向 | Three directions | 3つの研究の方向 |
+| Q4 | 推薦與選擇 | Recommendation and choice | おすすめと選択 |
+
+Verdict words for Q1:
+
+| Code | `zh-Hant` | `en` | `ja` |
+|---|---|---|---|
+| Go | 可以做 | Go | 取り組める |
+| Conditional | 有條件可以做 | Conditional | 条件付きで取り組める |
+| Redesign | 需要改題 | Redesign | テーマの作り直しが必要 |
 
 ## 5. Phase-2 research-plan headings
 

@@ -35,7 +35,7 @@
 | 14 | Raw-data fields and units | Run ID, thickness (mm), time (min), meltwater (g), room temp (°C) |
 | 15 | Analysis / graphs | Line graph of cumulative meltwater vs time; bar chart of early vs late rate |
 | 16 | Invalid-data, stop and redo rules | Redo if room temperature changes by more than 2 °C or ice cube cracks |
-| 17 | Difference from prior work / gap | Prior projects ranked materials once; this tests thickness with repeats |
+| 17 | Difference from prior work / gap | University demos compare materials with no numbers or repeats; this keeps one metal and changes only thickness, with 5 repeats |
 | 18 | Success criterion and next step | Clear trend across 5 repeats; next: E2 early vs late rate |
 
 ## Final validation

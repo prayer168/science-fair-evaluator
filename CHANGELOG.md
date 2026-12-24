@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0 - 2026-12-24
+
+- Added quick triage: one-line seeds get a short, phone-friendly answer (verdict, what is already done, three directions, recommendation) while still running both search lanes and every gate. "Full version" switches to the complete evaluation.
+- Replaced the placeholder prior-work rows in the Phase-1 examples with real sources checked on 2026-12-24 (Taipei and Pingtung science fair projects, UC Santa Barbara, UC Santa Cruz and Purdue physics demos, Kids' Quest, HugKum, School Compass), with links.
+- Added quick-triage examples in Traditional Chinese, English and Japanese, and a quick-triage section in the quality checklist.
+
 ## 2.0.0 - 2026-12-22
 
 - Multilingual output: answers follow the user's language, with built-in Traditional Chinese (Taiwan), English and Japanese headings, labels and fixed sentences in the new `references/localization.md`.

@@ -12,7 +12,7 @@
 |---|---|---|
 | Material the user provided | Verified | One observation, no data yet |
 | Regional prior work | Unsure | No region given; assumed international. Tell me your country or fair and I will search its archive too |
-| International prior work | Found | Many classroom demos on heat conduction and ice melting |
+| International prior work | Found | Several university demos and one classroom handout compare metal and plastic |
 | Safety limits | Known | Room temperature, no heat source, no sharp tools |
 | Main assumptions | Stated | Grade 4, about 6–8 weeks, household materials |
 
@@ -22,11 +22,16 @@ The observation is real heat conduction: a metal tray carries heat from the room
 
 | Source and year | What was tested | Method and measurement | Main finding | Overlap with this seed | What is still open | Source quality |
 |---|---|---|---|---|---|---|
-| [Museum or university outreach page on heat conduction] | Metal vs plastic vs wood | Time until ice melts | Metal fastest | High | Why thickness matters; no repeats reported | Educational |
-| [Published student project: "Which surface melts ice fastest?"] | 4–6 materials | Stopwatch, single trial each | Ranking only | High | Controls, repeats, mechanism | Student project |
-| [Physics textbook or open course chapter on thermal conductivity] | Conductivity values of common materials | Reference data | Metals conduct 100–1000× more than plastics | Background | Link to a child-scale measurement | Academic |
+| UC Santa Barbara Physics, "52.10 — Amazing Ice Melting Blocks" (lecture demo, undated) [1] | Aluminium plate vs plastic-foam plate, same colour and size | Watch which ice cube melts first; feel each plate | Ice on aluminium melts much faster; aluminium feels colder | High | No numbers, no repeats, one thickness | University demo (A) |
+| UC Santa Cruz Physics Demonstration Room, "Ice Melting Blocks" (undated) [2] | Aluminium vs plastic-foam block | Infrared thermometer shows both start at 17.5 °C; students predict, then watch | Gives k ≈ 205 W/m·K (aluminium) vs 0.03 W/m·K (foam) | High | Thickness and heat stored in the block not tested | University demo (A) |
+| Purdue Physics & Astronomy, "Demos: 3B-05 Ice Melting Blocks" (undated) [3] | Aluminium vs plastic block | Visual comparison | Ice on aluminium melts faster; page cites both conductivity and heat capacity | High | Heat capacity named but not separated from conductivity | University demo (A) |
+| Kids' Quest "Investigators on the Job", "Ice Melt" student handout (undated, NSF-supported SciGirls) [4] | Metal, plastic and wood samples | Observations at 1, 3, 5 … 15 min; no numeric melt measure | Compares heat conduction with electrical conduction | High | No meltwater mass, no controlled thickness | Educational (B) |
 
-Overlap: **O3** for the raw "which material is fastest" version. Novelty gate: **N2, redesign required**. Do-not-repeat: ranking plate materials by melt time with one trial each.
+Searched 2026-12-24, English only; no country given, so no regional fair archive was searched.
+
+Union of what is already known: metal melts ice faster than plastic, metal feels colder, and the cause is thermal conductivity. The demos also ask students to feel and predict. None of them measures meltwater, repeats trials or changes thickness.
+
+Overlap: **O3** for the raw "which material is fastest" version. Novelty gate: **N2, redesign required**. Do-not-repeat: ranking plate materials by melt time; "feel it, then watch it melt" as a one-off demo.
 
 ## Candidate comparison
 
@@ -49,12 +54,18 @@ Overlap: **O3** for the raw "which material is fastest" version. Novelty gate: *
 
 ### Candidate B | Can "feels colder" predict "melts faster"?
 
-- Overlap level and novelty gate: O2 / N1 (conditional: the prediction test must be in the title and purposes)
+- Overlap level and novelty gate: O2 / N1. The demos [1] [2] already ask students to feel and guess, so the new part must be a blind, scored rating tested against measured melt rates, written into the title and purposes.
 - Hard gates: Conditional pass, because touch ratings need a blind rating rule.
 
 ### Candidate C | Which cover keeps ice frozen longest?
 
 - Overlap level and novelty gate: O3 / N2. Shown so you can see why it is not recommended.
+
+Sources (checked 2026-12-24):
+1. https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/52.10.html
+2. https://ucscphysicsdemo.sites.ucsc.edu/?p=4978
+3. https://www.physics.purdue.edu/demos/display_page.php?item=3B-05
+4. https://sdpb.sd.gov/KQInvestigator/documents/Ice%20Melt%20Student.pdf
 
 ## Recommendation and choice
 

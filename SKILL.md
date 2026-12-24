@@ -2,7 +2,7 @@
 name: science-fair-evaluator
 description: Turns any rough science fair idea (a topic, observation, link, article, video, photo, file or dataset) into 3–5 safe, measurable, non-duplicate research directions for elementary or middle-school students, then writes a complete pre-experiment research plan for the one the user picks. Searches comparable prior projects in the user's country plus international research, grades overlap and novelty, checks safety and feasibility, and answers in the user's language (Traditional Chinese, English and Japanese templates built in). Use when someone says "is this a good science fair topic", "evaluate my science fair idea", "has this been done before", "help my student pick a science fair project", "科展題目評估", "這個題目會不會撞題", "科展前置作業", "自由研究のテーマを考えて" or "科学研究の計画書".
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 ---
 
 # Science Fair Evaluator
@@ -19,7 +19,9 @@ Treat every input as a research seed, not a finished title. The job has two phas
 
 ## Two-phase workflow
 
-- **Phase 1 — evaluate and offer candidates:** for any new seed without a selected candidate.
+- **Phase 1 — evaluate and offer candidates:** for any new seed without a selected candidate. It has two sizes:
+  - **Quick triage** (default when the seed is one or two sentences with no attachment and the user did not ask for a full evaluation, or when the user asks for a quick look: "quick", 「快速」「簡單看一下」, 「ざっと」「かんたんに」). Short enough to read on a phone. See "Quick triage" below.
+  - **Full evaluation** (default for attachments, links, files, longer notes, or when the user asks for "full", 「完整版」「完整評估」, 「くわしく」). The six steps below.
 - **Phase 2 — complete research plan:** only after the user explicitly selects a Phase-1 candidate by label, exact title, or an unambiguous statement (for example "go with B", 「選 B」, 「Bでお願いします」). If the user supplies an already-final title and asks for the plan, run the novelty/overlap gate on it first.
 
 Do not skip Phase 1 because the input is short. Do not write the full plan while the user is still comparing. Do not enter Phase 2 for a direction rated redesign-required or near-duplicate.
@@ -66,6 +68,17 @@ Each candidate must be safe, feasible, pass or conditionally pass the novelty ga
 
 End Phase 1 with clearly separate choices and ask for one selection. Use a native choice control if the agent has one; otherwise use the localized selection line from `references/localization.md`. Do not imply that Markdown creates buttons.
 
+## Quick triage
+
+Quick triage is a shorter answer, not a lighter check. Still read the seed, search both lanes, find the 2–3 strongest comparable works, run the hard gates and the novelty/overlap gate. Then answer with only the four parts in `references/candidate-selection-template.md` (Q1–Q4):
+
+1. **Q1 Verdict:** one line with Go / Conditional / Redesign, the overlap level and the novelty gate.
+2. **Q2 Already done:** 2–3 bullets naming real sources found in this search and what they showed; one line on the search boundary.
+3. **Q3 Three directions:** for each, the title, the question in one line, what to measure, O/N and the biggest risk. No comparison table.
+4. **Q4 Recommendation and choice:** one pick with one reason, the selection line, and the localized "full version" line.
+
+Keep it to about 250 English words, 500 Chinese characters or 700 Japanese characters, plus a short source list. If the user asks for the full version, run the full evaluation and keep the same candidate labels where they still hold. If the user selects a candidate from quick triage, go to Phase 2; the full prior-work matrix is built there in S2.
+
 ## Phase 2 — Complete research plan
 
 1. Re-open the selected candidate and refresh any time-sensitive sources.
@@ -90,7 +103,8 @@ Formal experiments start only when G0–G3 pass or each conditional item has a w
 
 ## Output format
 
-- Phase 1: evidence ledger → seed diagnosis and prior-work table → candidate comparison table → candidate cards → recommendation → selection line.
+- Phase 1, quick triage: Q1 verdict → Q2 already done → Q3 three directions → Q4 recommendation, selection line and full-version line → sources.
+- Phase 1, full evaluation: evidence ledger → seed diagnosis and prior-work table → candidate comparison table → candidate cards → recommendation → selection line.
 - Phase 2: the full plan in template order, ending with the validation verdict line and a one-line offer of the student topic card.
 - Student card: one printable page in the order of `references/student-card-template.md`.
 - Worked examples of both phases are in `examples/`.
