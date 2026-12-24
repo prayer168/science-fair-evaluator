@@ -148,6 +148,16 @@ Formal trials must not be described as ready to begin if G0–G3 are unresolved.
 - [ ] No section contains contradictory sample sizes, durations, or material quantities.
 - [ ] No Discussion or Conclusion section is included in a prework report.
 
+## M. Quick Triage
+
+When the answer is a quick triage:
+
+- [ ] Both search lanes were run and Q2 names only real sources found in this search.
+- [ ] Hard gates and the novelty/overlap gate were applied; Q1 shows the O-level and N-level.
+- [ ] Q3 has no more than three directions, each with what to measure and its biggest risk; none failed a hard gate.
+- [ ] No comparison table; length within the limit in `SKILL.md`.
+- [ ] The selection line and the full-version line are both present, in the output language.
+
 ## Final Verdict
 
 Classify the deliverable:

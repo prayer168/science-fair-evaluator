@@ -8,12 +8,13 @@ Turn a rough science fair idea into a project a student can really carry out, an
 
 ### What you get
 
-1. **3–5 research directions** from any starting point: a topic, an observation, a link, an article, a video, a photo or a dataset.
-2. **A prior-work check** against past science fair projects in your country and international research, with an overlap level (O0–O4), a novelty decision (N0–N3) and a list of variables that are already overdone.
-3. **Safety and feasibility gates**: unsafe, untestable or adult-run ideas are redesigned or dropped before scoring.
-4. **A scored comparison** on eleven criteria, with one recommendation and a clear choice for you.
-5. **A complete pre-experiment research plan** for the direction you pick: question, prediction, purposes, experiments with an 18-field design table, blank record tables, analysis plan, safety table, budget, schedule, fallbacks and APA references. It has no Discussion or Conclusion, because no data exists yet.
-6. **A one-page student topic card** the student can follow alone.
+1. **A quick verdict for one-line ideas**: whether it has been done, three directions and one pick, short enough for a phone. Say "full version" for the complete comparison.
+2. **3–5 research directions** from any starting point: a topic, an observation, a link, an article, a video, a photo or a dataset.
+3. **A prior-work check** against past science fair projects in your country and international research, with an overlap level (O0–O4), a novelty decision (N0–N3) and a list of variables that are already overdone.
+4. **Safety and feasibility gates**: unsafe, untestable or adult-run ideas are redesigned or dropped before scoring.
+5. **A scored comparison** on eleven criteria, with one recommendation and a clear choice for you.
+6. **A complete pre-experiment research plan** for the direction you pick: question, prediction, purposes, experiments with an 18-field design table, blank record tables, analysis plan, safety table, budget, schedule, fallbacks and APA references. It has no Discussion or Conclusion, because no data exists yet.
+7. **A one-page student topic card** the student can follow alone.
 
 ### Levels and languages
 
@@ -33,12 +34,13 @@ Web search or browsing, so prior work can be checked. Without it the skill still
 
 ### 你會得到
 
-1. 從題目、觀察、連結、文章、影片、照片或資料出發的 **3～5 個研究方向**。
-2. 對照你所在地區的歷屆科展與國際文獻的**撞題檢核**，標出重疊等級（O0～O4）、新穎性判定（N0～N3）與「不要再重複」的變因清單。
-3. **安全與可行性關卡**：危險、無法檢驗或主要由大人操作的題目，評分前就先重設或淘汰。
-4. 十一項指標的**評分比較**，附一個推薦與清楚的選項。
-5. 選定方向後的**完整前置作業作品書**：研究問題、預測、目的、含 18 欄位設計表的實驗、空白紀錄表、分析計畫、安全表、預算、時程、備案與 APA 參考文獻。因為還沒有數據，所以不寫討論與結論。
-6. 學生能自己照著做的**一頁式學生版題目卡**。
+1. 一句話題目的**快速判斷**：有沒有人做過、三個方向和一個推薦，手機上就讀得完；回覆「完整版」看完整比較。
+2. 從題目、觀察、連結、文章、影片、照片或資料出發的 **3～5 個研究方向**。
+3. 對照你所在地區的歷屆科展與國際文獻的**撞題檢核**，標出重疊等級（O0～O4）、新穎性判定（N0～N3）與「不要再重複」的變因清單。
+4. **安全與可行性關卡**：危險、無法檢驗或主要由大人操作的題目，評分前就先重設或淘汰。
+5. 十一項指標的**評分比較**，附一個推薦與清楚的選項。
+6. 選定方向後的**完整前置作業作品書**：研究問題、預測、目的、含 18 欄位設計表的實驗、空白紀錄表、分析計畫、安全表、預算、時程、備案與 APA 參考文獻。因為還沒有數據，所以不寫討論與結論。
+7. 學生能自己照著做的**一頁式學生版題目卡**。
 
 ### 年段與語言
 
@@ -58,12 +60,13 @@ Web search or browsing, so prior work can be checked. Without it the skill still
 
 ### できること
 
-1. テーマ、観察、リンク、記事、動画、写真、データから **3〜5個の研究の方向** を提案。
-2. あなたの地域の過去の科学作品と海外の研究をもとに **重複チェック**。重なり（O0〜O4）、新しさの判定（N0〜N3）、もうやり尽くされた条件の一覧を示します。
-3. **安全と実現性のチェック**：危険なもの、確かめられないもの、大人が主に作業するものは採点前に作り直すか外します。
-4. 11項目での **採点比較** と、おすすめ一つ、選びやすい選択肢。
-5. 選んだ方向の **実験前の研究計画書**：問い、予想、目的、18項目の実験設計表、空欄の記録表、分析の計画、安全表、予算、日程、代わりの案、APA形式の参考文献。まだデータがないので、考察とまとめは書きません。
-6. 子どもが一人で見て進められる **1枚の児童用テーマカード**。
+1. 一文のアイデアには **ざっと判定**：すでにあるか、3つの方向、おすすめ一つ。スマホで読める長さで、「くわしく」と返すと詳しい比較になります。
+2. テーマ、観察、リンク、記事、動画、写真、データから **3〜5個の研究の方向** を提案。
+3. あなたの地域の過去の科学作品と海外の研究をもとに **重複チェック**。重なり（O0〜O4）、新しさの判定（N0〜N3）、もうやり尽くされた条件の一覧を示します。
+4. **安全と実現性のチェック**：危険なもの、確かめられないもの、大人が主に作業するものは採点前に作り直すか外します。
+5. 11項目での **採点比較** と、おすすめ一つ、選びやすい選択肢。
+6. 選んだ方向の **実験前の研究計画書**：問い、予想、目的、18項目の実験設計表、空欄の記録表、分析の計画、安全表、予算、日程、代わりの案、APA形式の参考文献。まだデータがないので、考察とまとめは書きません。
+7. 子どもが一人で見て進められる **1枚の児童用テーマカード**。
 
 ### 学年と言語
 

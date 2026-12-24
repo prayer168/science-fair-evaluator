@@ -2,7 +2,7 @@
 
 `science-fair-evaluator` 是一套專為臺灣國小科展設計的 AI Skill，協助教師與學生從題目萌芽、相似研究搜尋、科展可行性評估、研究演化、實驗設計、資料分析，到完整前置作業報告書的產出。
 
-目前版本：`2.0.0`
+目前版本：`2.1.0`
 
 > 核心研究鏈：**真實問題 → 科學機制 → 可量測方法 → 實驗或原型 → 數據分析 → 真實情境驗證**
 
@@ -17,7 +17,7 @@
 - **English**: school, district, state or national fair conventions in the user's country; APA 7 "References".
 - **日本語**：地域の科学作品展・自由研究コンクールの慣例、「参考文献」。
 
-其他語言會依英文模板翻譯，結構不變。也支援國中年段，並可在作品書完成後產出一頁式學生版題目卡。標題對照、固定句與各地區要先查的科展資料在 `references/localization.md`，三種語言的範例在 `examples/`。
+其他語言會依英文模板翻譯，結構不變。也支援國中年段，並可在作品書完成後產出一頁式學生版題目卡。一句話的題目會先給手機好讀的快速初評，回覆「完整版」再看完整比較。標題對照、固定句與各地區要先查的科展資料在 `references/localization.md`，三種語言的範例在 `examples/`。
 
 ## 上架 Agensi
 
@@ -387,6 +387,9 @@ science-fair-evaluator/
 │   └── research-evolution-engine.md
 ├── examples/
 │   ├── README.md
+│   ├── quick-triage.en.md
+│   ├── quick-triage.zh-Hant.md
+│   ├── quick-triage.ja.md
 │   ├── phase1-walkthrough.en.md
 │   ├── phase1-walkthrough.zh-Hant.md
 │   ├── phase1-walkthrough.ja.md

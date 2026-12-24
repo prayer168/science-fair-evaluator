@@ -1,6 +1,36 @@
 # Phase-1 template: evaluation and candidate selection
 
-Use this structure for every Phase-1 answer. Render every heading, label and status word in the output language with `localization.md` (IDs P1–P5). Keep it decision-focused: do not draft the full research plan until the user selects a candidate.
+Phase 1 has two sizes. Use **Quick triage (Q1–Q4)** for one-line seeds or when the user asks for a quick look, and the **full evaluation (P1–P5)** otherwise (see `SKILL.md`).
+
+## Quick triage
+
+### Q1 Verdict
+
+`Go / Conditional / Redesign · O_ · N_` and one sentence on why.
+
+### Q2 Already done
+
+- Source name and year: what it tested and found (real sources from this search only).
+- Source name and year: …
+- One line on the search boundary (languages, lanes, date).
+
+### Q3 Three directions
+
+**A | Title** — question in one line. Measure: __. O_/N_. Biggest risk: __.
+
+**B | Title** — …
+
+**C | Title** — …
+
+Only directions that pass or conditionally pass the hard gates. If fewer than three are viable, say so instead of padding.
+
+### Q4 Recommendation and choice
+
+One pick and one reason. Then the localized selection line and the localized full-version line from `localization.md`. End with a numbered source list with links.
+
+## Full evaluation
+
+Use this structure for every full Phase-1 answer. Render every heading, label and status word in the output language with `localization.md` (IDs P1–P5). Keep it decision-focused: do not draft the full research plan until the user selects a candidate.
 
 ## P1 Evidence ledger
 
